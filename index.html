@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant basque Brive-la-Gaillarde — L'Instant Basque</title>
+<meta name="description" content="Cuisine basque authentique à Brive-la-Gaillarde. Chef étoilé Michelin, axoa, merlu à l'espagnol, jambon Cinco Jotas, bœuf limousin, cave à vins généreuse. Produits frais quotidiens. Réservez : 05 55 23 15 56.">
+<meta property="og:title" content="L'Instant Basque — Restaurant basque à Brive-la-Gaillarde">
+<meta property="og:description" content="Cuisine basque authentique, chef étoilé, cave à vins de François. Axoa, merlu, jambon Cinco Jotas. Réservez en ligne en 6 langues.">
+<meta property="og:type" content="restaurant">
+<meta property="og:locale" content="fr_FR">
+<link rel="canonical" href="https://www.linstantbasque.com/le-restaurant">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"L'Instant Basque","description":"Restaurant de cuisine basque française et espagnole à Brive-la-Gaillarde. Chef formé dans 6 maisons étoilées Michelin. Cave à vins généreuse conseillée par François. Produits frais livrés quotidiennement.","url":"https://www.linstantbasque.com","telephone":"+33555231556","email":"instantbasque.brive@gmail.com","address":{"@type":"PostalAddress","streetAddress":"21 Promenade des Tilleuls","postalCode":"19100","addressLocality":"Brive-la-Gaillarde","addressCountry":"FR"},"geo":{"@type":"GeoCoordinates","latitude":45.1585,"longitude":1.5319},"servesCuisine":["Basque","Française","Espagnole"],"priceRange":"€€–€€€","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"12:00","closes":"14:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"19:00","closes":"22:00"}],"hasMenu":"https://instantbasquebrive.github.io/menu/","sameAs":["https://www.facebook.com/Linstant-Basque-155129811227772/","https://www.instagram.com/l_instant_basque_"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --rouge:      #B5161E;
+  --rouge-vif:  #D0222A;
+  --rouge-fonce:#85100F;
+  --rouge-bg:   #FDF0F0;
+  --vert:       #1B4530;
+  --vert-moyen: #2D6A4F;
+  --vert-bg:    #EBF5EE;
+  --blanc:      #FDFCFA;
+  --creme:      #F4EFE6;
+  --gris:       #E0D8CE;
+  --gris-t:     #6B5E52;
+  --brun:       #28180E;
+  --texte:      #1E120A;
+  --serif:      'Playfair Display', Georgia, serif;
+  --sans:       'Source Sans 3', system-ui, sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--texte);background:var(--blanc);overflow-x:hidden;line-height:1.7}
+
+/* BANDE TRICOLORE */
+.triband{height:5px;background:linear-gradient(90deg,var(--rouge) 33.33%,#fff 33.33%,#fff 66.66%,var(--vert) 66.66%);position:fixed;top:0;left:0;right:0;z-index:600}
+
+/* NAV */
+nav{position:fixed;top:5px;left:0;right:0;z-index:500;background:#fff;border-bottom:2px solid var(--rouge);height:62px;display:flex;align-items:center;padding:0 2rem;gap:1rem;box-shadow:0 2px 16px rgba(0,0,0,0.08)}
+.nav-logo{display:flex;align-items:center;gap:0.7rem;text-decoration:none;flex-shrink:0}
+.nav-logo img{height:36px;width:auto}
+.nav-brand{font-family:var(--serif);font-size:0.95rem;font-weight:700;color:var(--rouge-fonce);line-height:1.15}
+.nav-brand small{display:block;font-family:var(--sans);font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--gris-t);font-weight:400}
+.nav-links{display:flex;gap:1.4rem;list-style:none;align-items:center;margin-left:auto}
+.nav-links a{font-size:0.76rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--texte);text-decoration:none;transition:color 0.2s}
+.nav-links a:hover{color:var(--rouge)}
+.btn-nav{background:var(--rouge);color:#fff!important;padding:0.48rem 1.2rem;border-radius:2px;transition:background 0.2s!important}
+.btn-nav:hover{background:var(--rouge-fonce)!important}
+.nav-icons{display:flex;gap:0.4rem;margin-left:0.5rem}
+.nav-icons a{width:30px;height:30px;border-radius:50%;background:var(--creme);display:flex;align-items:center;justify-content:center;transition:background 0.2s;text-decoration:none}
+.nav-icons a:hover{background:var(--rouge)}
+.nav-icons a:hover svg{stroke:#fff;fill:none}
+.nav-icons svg{width:13px;height:13px;stroke:var(--brun);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:stroke 0.2s}
+.nav-icons .wa-icon svg{stroke:#25D366}
+.nav-icons .wa-icon:hover{background:#25D366}
+.nav-icons .wa-icon:hover svg{stroke:#fff}
+
+/* FLOTTANTS */
+.float-wa{position:fixed;bottom:1.5rem;right:1.5rem;z-index:490;display:flex;align-items:center;gap:0.5rem;background:#25D366;color:#fff;padding:0.65rem 1.15rem 0.65rem 0.85rem;border-radius:50px;text-decoration:none;font-size:0.82rem;font-weight:700;box-shadow:0 4px 18px rgba(37,211,102,0.4);transition:transform 0.2s,box-shadow 0.2s}
+.float-wa:hover{transform:translateY(-2px);box-shadow:0 8px 26px rgba(37,211,102,0.55)}
+.float-wa svg{width:20px;height:20px;fill:#fff;flex-shrink:0}
+.sticky-resa{display:none;position:fixed;bottom:0;left:0;right:0;z-index:480;background:var(--rouge);color:#fff;text-align:center;padding:0.95rem;font-weight:700;font-size:0.9rem;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;border-top:3px solid var(--rouge-fonce)}
+
+/* HERO */
+.hero{margin-top:67px;display:grid;grid-template-columns:1fr 1fr;min-height:88vh}
+.hero-gauche{background:var(--rouge-fonce);display:flex;flex-direction:column;justify-content:center;padding:4rem 3.5rem 4rem 5rem;position:relative;overflow:hidden}
+.hero-gauche::after{content:'';position:absolute;top:0;right:-4rem;width:8rem;bottom:0;background:var(--rouge-fonce);clip-path:polygon(0 0,0 100%,100% 100%);z-index:1}
+.hero-gauche>*{position:relative;z-index:2}
+.hero-eye{font-size:0.7rem;letter-spacing:0.35em;text-transform:uppercase;color:rgba(255,255,255,0.55);margin-bottom:1.2rem}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.5rem,4.5vw,4.5rem);color:#fff;line-height:1.08;margin-bottom:0.3rem}
+.hero h1 em{font-style:italic}
+.hero-sub{font-family:var(--serif);font-style:italic;font-size:1rem;color:rgba(255,255,255,0.6);margin-bottom:1.5rem;padding-left:1rem;border-left:3px solid rgba(255,255,255,0.25)}
+.hero-quote{font-size:0.9rem;color:rgba(255,255,255,0.8);font-style:italic;margin-bottom:2.5rem;line-height:1.6}
+.hero-btns{display:flex;flex-direction:column;gap:0.65rem;max-width:260px}
+.btn-blanc{display:flex;align-items:center;justify-content:center;gap:0.4rem;background:#fff;color:var(--rouge-fonce);padding:0.82rem 1.4rem;border-radius:2px;font-weight:700;font-size:0.82rem;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none;transition:background 0.2s}
+.btn-blanc:hover{background:var(--creme)}
+.btn-outline-w{display:flex;align-items:center;justify-content:center;gap:0.4rem;background:transparent;color:#fff;padding:0.82rem 1.4rem;border-radius:2px;font-weight:600;font-size:0.82rem;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none;border:1px solid rgba(255,255,255,0.35);transition:border-color 0.2s,background 0.2s}
+.btn-outline-w:hover{border-color:#fff;background:rgba(255,255,255,0.08)}
+.hero-droite{display:grid;grid-template-rows:1fr 1fr}
+.hp1{background:url('https://www.linstantbasque.com/img/photos/ret-0019-calque-26-6140b4af71609.jpg') center/cover;border-bottom:4px solid var(--vert)}
+.hp2{background:url('https://www.linstantbasque.com/img/photos/ret-0039-calque-3-6140b501355cf.jpg') center/cover}
+.hero-horaires{position:absolute;bottom:1.2rem;left:50%;transform:translateX(-50%);background:var(--vert);color:#fff;padding:0.55rem 1.2rem;border-radius:2px;font-size:0.75rem;font-weight:700;letter-spacing:0.06em;white-space:nowrap;z-index:10}
+
+/* TRUST */
+.trust{background:var(--vert);display:flex;flex-wrap:wrap;justify-content:center}
+.t-item{padding:1.3rem 2.8rem;text-align:center;color:#fff;border-right:1px solid rgba(255,255,255,0.12)}
+.t-item:last-child{border-right:none}
+.t-n{font-family:var(--serif);font-size:2rem;color:#b7e4c7;display:block;line-height:1}
+.t-l{font-size:0.68rem;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-top:0.15rem}
+
+/* SECTIONS */
+section{padding:5rem 2rem}
+.w{max-width:1120px;margin:0 auto}
+.eye{display:inline-flex;align-items:center;gap:0.5rem;font-size:0.68rem;letter-spacing:0.3em;text-transform:uppercase;font-weight:700;color:var(--rouge);margin-bottom:0.7rem}
+.eye::before{content:'';display:block;width:18px;height:2px;background:var(--rouge)}
+h2.titre{font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,3vw,2.6rem);color:var(--brun);line-height:1.2;margin-bottom:1rem}
+h2.titre em{font-style:italic;color:var(--rouge)}
+h2.titre.w{color:#fff}
+h2.titre.w em{color:#ffb3b5}
+
+/* INFOS */
+.sec-infos{background:var(--creme)}
+.infos-g{display:grid;grid-template-columns:repeat(4,1fr);margin-top:2rem;border:1px solid var(--gris);border-radius:3px;overflow:hidden}
+.ic{background:#fff;padding:1.5rem 1.3rem;border-right:1px solid var(--gris);border-bottom:1px solid var(--gris)}
+.ic:nth-child(4n){border-right:none}
+.ic:nth-child(n+5){border-bottom:none}
+.ic-ico{font-size:1.3rem;margin-bottom:0.45rem}
+.ic-l{font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--rouge);font-weight:700;margin-bottom:0.25rem}
+.ic-v{font-size:0.88rem;color:var(--texte);line-height:1.55}
+.ic-v a{color:var(--rouge);text-decoration:none}
+.ic-v a:hover{text-decoration:underline}
+
+/* PHILO */
+.sec-philo{background:#fff}
+.philo-g{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.photos-g{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:240px 170px;gap:6px}
+.photos-g .pg1{grid-column:1/-1;overflow:hidden;border-radius:3px 3px 0 0}
+.photos-g .pg2,.photos-g .pg3{overflow:hidden}
+.photos-g .pg2{border-radius:0 0 0 3px}
+.photos-g .pg3{border-radius:0 0 3px 0}
+.photos-g img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.5s}
+.photos-g div:hover img{transform:scale(1.05)}
+.philo-q{font-family:var(--serif);font-style:italic;font-size:1.2rem;color:var(--rouge-fonce);border-left:4px solid var(--rouge);padding:0.7rem 0 0.7rem 1.3rem;margin-bottom:1.4rem;line-height:1.65}
+.philo-p{color:var(--gris-t);font-size:0.97rem;line-height:1.8;margin-bottom:0.9rem}
+.philo-tags{display:flex;flex-wrap:wrap;gap:0.45rem;margin-top:1.4rem}
+.ptag{font-size:0.68rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;border:1px solid var(--rouge);color:var(--rouge);padding:0.3rem 0.8rem;border-radius:2px}
+
+/* MENU */
+.sec-menu{background:var(--creme)}
+.mtabs{display:flex;border-bottom:2px solid var(--gris);margin-bottom:2.5rem;flex-wrap:wrap;overflow-x:auto}
+.mt{padding:0.8rem 1.3rem;background:none;border:none;border-bottom:3px solid transparent;margin-bottom:-2px;font-size:0.75rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--gris-t);cursor:pointer;transition:all 0.2s;white-space:nowrap;font-family:var(--sans)}
+.mt:hover{color:var(--rouge)}
+.mt.on{color:var(--rouge);border-bottom-color:var(--rouge)}
+.mpanel{display:none}
+.mpanel.on{display:block}
+.mcat{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var(--vert);border-bottom:1px solid var(--gris);padding-bottom:0.4rem;margin:1.8rem 0 1.1rem}
+.mcat:first-child{margin-top:0}
+.mi{display:flex;justify-content:space-between;align-items:baseline;gap:2rem;padding:0.8rem 0;border-bottom:1px dashed var(--gris)}
+.mi:last-child{border-bottom:none}
+.mi-n{font-weight:600;font-size:0.96rem}
+.mi-d{font-size:0.84rem;color:var(--gris-t);font-style:italic;line-height:1.45;margin-top:0.12rem}
+.mi-p{font-family:var(--serif);font-size:1.02rem;color:var(--rouge);white-space:nowrap;flex-shrink:0}
+.bv{display:inline-block;font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;background:var(--vert-bg);color:var(--vert);border:1px solid #74c69d;padding:1px 5px;border-radius:2px;vertical-align:middle;margin-left:5px}
+.menu-box{background:var(--rouge-fonce);color:#fff;border-radius:3px;padding:2.2rem}
+.menu-box-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:0.2rem}
+.menu-box-top h3{font-family:var(--serif);font-size:1.4rem;font-weight:400}
+.menu-box-prix{font-family:var(--serif);font-size:1.9rem;color:#ffb3b5}
+.menu-box-ttc{font-size:0.65rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:1.4rem}
+.menu-box-col{margin-bottom:1.1rem}
+.menu-box-col strong{font-size:0.68rem;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.45);display:block;margin-bottom:0.4rem}
+.menu-box-col ul{list-style:none}
+.menu-box-col ul li{font-size:0.9rem;color:rgba(255,255,255,0.78);padding:0.28rem 0;border-bottom:1px solid rgba(255,255,255,0.06);line-height:1.5}
+.menu-box-col ul li::before{content:'— ';color:rgba(255,255,255,0.3)}
+.menu-ctas{display:flex;gap:0.8rem;margin-top:2rem;flex-wrap:wrap}
+.btn-vert{display:inline-flex;align-items:center;gap:0.4rem;background:var(--vert);color:#fff;padding:0.82rem 1.8rem;border-radius:2px;font-weight:700;font-size:0.82rem;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;transition:background 0.2s}
+.btn-vert:hover{background:var(--vert-moyen)}
+.btn-rouge{display:inline-flex;align-items:center;gap:0.4rem;background:var(--rouge);color:#fff;padding:0.82rem 1.8rem;border-radius:2px;font-weight:700;font-size:0.82rem;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;transition:background 0.2s;border:none;cursor:pointer;font-family:var(--sans)}
+.btn-rouge:hover{background:var(--rouge-fonce)}
+
+/* CAVE */
+.sec-cave{background:var(--brun);position:relative;overflow:hidden}
+.sec-cave::before{content:'';position:absolute;inset:0;background:url('https://www.linstantbasque.com/img/photos/ret-0002-calque-42-6140b1d388be8.jpg') center/cover;opacity:0.12}
+.cave-g{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;position:relative;z-index:2}
+.cave-photos{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.cave-ph{overflow:hidden;border-radius:2px}
+.cave-ph img{width:100%;height:190px;object-fit:cover;display:block;filter:brightness(0.82) saturate(1.1);transition:filter 0.4s}
+.cave-ph:hover img{filter:brightness(1)}
+.cave-ph.tall{grid-row:span 2}
+.cave-ph.tall img{height:385px}
+.cave-eye{display:inline-flex;align-items:center;gap:0.5rem;font-size:0.68rem;letter-spacing:0.3em;text-transform:uppercase;font-weight:700;color:#ffb3b5;margin-bottom:0.7rem}
+.cave-eye::before{content:'';display:block;width:18px;height:2px;background:#ffb3b5}
+.cave-p{color:rgba(255,255,255,0.7);font-size:0.97rem;line-height:1.8;margin-bottom:0.9rem}
+.cave-francois{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-left:4px solid var(--rouge-vif);padding:1.2rem 1.4rem;border-radius:0 3px 3px 0;margin-top:1.8rem}
+.cave-f-nom{font-family:var(--serif);font-size:1.2rem;color:#fff;margin-bottom:0.1rem}
+.cave-f-role{font-size:0.7rem;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:0.7rem}
+.cave-f-txt{font-size:0.91rem;color:rgba(255,255,255,0.68);font-style:italic;line-height:1.7}
+.cave-tags{display:flex;flex-wrap:wrap;gap:0.45rem;margin-top:1.5rem}
+.ctag{font-size:0.66rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;border:1px solid rgba(255,255,255,0.18);color:rgba(255,255,255,0.58);padding:0.3rem 0.75rem;border-radius:2px}
+
+/* CHEFS */
+.sec-chefs{background:#fff}
+.chefs-g{display:grid;grid-template-columns:5fr 7fr;gap:5rem;align-items:start}
+.chef-img{position:relative}
+.chef-img img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:3px;display:block;filter:sepia(6%) brightness(0.96)}
+.chef-img::after{content:'';position:absolute;bottom:-10px;right:-10px;left:10px;top:10px;border:2px solid var(--rouge);border-radius:3px;z-index:-1}
+.chef-nom{font-family:var(--serif);font-size:2rem;font-weight:400;margin-bottom:0.1rem}
+.chef-role{font-style:italic;color:var(--rouge);margin-bottom:1.4rem;font-size:0.93rem}
+.chef-bio{color:var(--gris-t);font-size:0.96rem;line-height:1.82;margin-bottom:1.4rem}
+.etoiles-g{display:grid;grid-template-columns:1fr 1fr;gap:0.45rem;margin-bottom:1.8rem}
+.et-item{background:var(--creme);border-left:3px solid var(--rouge);padding:0.55rem 0.85rem}
+.et-nom{font-size:0.83rem;font-weight:600;color:var(--texte)}
+.et-s{font-size:0.7rem;color:var(--rouge);margin-top:0.08rem}
+.team-note{background:var(--vert-bg);border-left:3px solid var(--vert);padding:0.95rem 1.1rem;font-size:0.9rem;color:var(--vert);line-height:1.75}
+
+/* GALERIE */
+.sec-gal{background:var(--creme);padding-bottom:0}
+.gal-h{text-align:center;margin-bottom:2rem}
+.gal-g{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:250px 190px;gap:4px}
+.gi{overflow:hidden;position:relative}
+.gi img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.88);transition:transform 0.55s,filter 0.35s}
+.gi:hover img{transform:scale(1.06);filter:brightness(1)}
+.gi:first-child{grid-row:1/-1}
+.gi:nth-child(2){border-left:4px solid var(--rouge)}
+.gi:nth-child(4){border-left:4px solid var(--vert)}
+
+/* AVIS */
+.sec-avis{background:var(--rouge-fonce)}
+.avis-g{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2rem}
+.avis-c{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.09);padding:1.4rem;border-radius:3px}
+.avis-e{color:#FFD700;font-size:0.82rem;margin-bottom:0.7rem}
+.avis-t{font-size:0.91rem;color:rgba(255,255,255,0.8);font-style:italic;line-height:1.7;margin-bottom:0.9rem}
+.avis-a{font-size:0.74rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.38)}
+
+/* RESA */
+.sec-resa{background:var(--vert);text-align:center}
+.resa-tel{display:block;font-family:var(--serif);font-size:clamp(1.9rem,4vw,3rem);color:#fff;text-decoration:none;margin:0.7rem 0 0.3rem;transition:color 0.2s}
+.resa-tel:hover{color:#b7e4c7}
+.resa-adr{color:rgba(255,255,255,0.55);font-size:0.88rem;margin-bottom:1.8rem}
+.resa-btns{display:flex;gap:0.8rem;justify-content:center;flex-wrap:wrap;margin-bottom:2rem}
+.btn-blanc-plein{display:inline-flex;align-items:center;gap:0.4rem;background:#fff;color:var(--vert);padding:0.85rem 2rem;border-radius:2px;font-weight:700;font-size:0.82rem;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;transition:background 0.2s}
+.btn-blanc-plein:hover{background:var(--vert-bg)}
+.btn-ow{display:inline-flex;align-items:center;gap:0.4rem;background:transparent;color:#fff;padding:0.85rem 2rem;border-radius:2px;font-weight:700;font-size:0.82rem;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;border:2px solid rgba(255,255,255,0.35);transition:border-color 0.2s,background 0.2s}
+.btn-ow:hover{border-color:#fff;background:rgba(255,255,255,0.08)}
+.lang-t{font-size:0.68rem;letter-spacing:0.25em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:0.75rem}
+.lang-g{display:flex;gap:0.45rem;justify-content:center;flex-wrap:wrap}
+.lang-a{display:inline-flex;align-items:center;gap:0.35rem;background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.8);border:1px solid rgba(255,255,255,0.18);padding:0.48rem 0.95rem;border-radius:2px;font-size:0.8rem;font-weight:600;text-decoration:none;transition:background 0.2s,border-color 0.2s}
+.lang-a:hover{background:rgba(255,255,255,0.2);border-color:rgba(255,255,255,0.45)}
+
+/* FOOTER */
+footer{background:var(--brun);padding:4rem 2rem 2rem}
+.footer-g{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,0.08)}
+.f-logo{font-family:var(--serif);font-size:1.35rem;color:#fff;margin-bottom:0.3rem}
+.f-desc{font-size:0.86rem;color:rgba(255,255,255,0.4);line-height:1.8;margin-bottom:1rem}
+.f-soc{display:flex;gap:0.45rem}
+.f-s{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,0.07);display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:0.72rem;font-weight:700;color:rgba(255,255,255,0.6);transition:background 0.2s,color 0.2s}
+.f-s:hover{background:var(--rouge);color:#fff}
+.f-s.wa:hover{background:#25D366}
+.f-col-t{font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:0.9rem;font-weight:700}
+.f-links{list-style:none}
+.f-links li{margin-bottom:0.45rem}
+.f-links a{color:rgba(255,255,255,0.5);text-decoration:none;font-size:0.86rem;transition:color 0.2s}
+.f-links a:hover{color:#fff}
+.f-cline{display:flex;gap:0.5rem;margin-bottom:0.5rem;font-size:0.86rem;color:rgba(255,255,255,0.48);align-items:flex-start}
+.f-cline a{color:rgba(255,255,255,0.7);text-decoration:none;transition:color 0.2s}
+.f-cline a:hover{color:#fff}
+.footer-bot{max-width:1120px;margin:1.5rem auto 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.8rem}
+.footer-leg{font-size:0.72rem;color:rgba(255,255,255,0.22)}
+.footer-leg a{color:rgba(255,255,255,0.32);text-decoration:none}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 0.65s ease,transform 0.65s ease}
+.reveal.ok{opacity:1;transform:none}
+
+/* RESPONSIVE */
+@media(max-width:960px){
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero-gauche{padding:3.5rem 2rem;order:2}
+  .hero-gauche::after{display:none}
+  .hero-droite{height:55vw;grid-template-rows:1fr;order:1}
+  .hp1{height:100%;display:block}
+  .hp2{display:none}
+  .hero-horaires{bottom:0.8rem}
+  .nav-links{display:none}
+  .philo-g,.cave-g,.chefs-g{grid-template-columns:1fr;gap:2.5rem}
+  .infos-g{grid-template-columns:1fr 1fr}
+  .ic:nth-child(2n){border-right:none}
+  .ic:nth-child(n+7){border-bottom:none}
+  .ic:nth-child(4n){border-right:unset}
+  .etoiles-g{grid-template-columns:1fr}
+  .avis-g{grid-template-columns:1fr}
+  .footer-g{grid-template-columns:1fr 1fr;gap:2rem}
+  .gal-g{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .gi:first-child{grid-row:auto;grid-column:1/-1;height:220px}
+  .gi{height:160px}
+  .trust{flex-direction:column}
+  .t-item{border-right:none;border-bottom:1px solid rgba(255,255,255,0.1)}
+  .sticky-resa{display:block}
+  footer{padding-bottom:4.5rem}
+  .float-wa{bottom:4.5rem;right:1rem;padding:0.7rem;border-radius:50%}
+  .float-wa span{display:none}
+}
+@media(max-width:600px){
+  section{padding:3.5rem 1.2rem}
+  nav{padding:0 1.2rem}
+  .infos-g{grid-template-columns:1fr}
+  .ic:nth-child(n){border-right:none}
+  .footer-g{grid-template-columns:1fr}
+  .photos-g{grid-template-columns:1fr;grid-template-rows:200px 155px 155px}
+  .photos-g .pg1{border-radius:3px}
+  .photos-g .pg2{border-radius:0}
+  .photos-g .pg3{border-radius:3px}
+  .cave-photos{grid-template-columns:1fr}
+  .cave-ph.tall img,.cave-ph img{height:190px}
+  .menu-box{padding:1.5rem}
+}
+</style>
+</head>
+<body>
+
+<div class="triband" aria-hidden="true"></div>
+
+<!-- ══ NAV ══ -->
+<nav role="navigation" aria-label="Navigation principale">
+  <a href="#haut" class="nav-logo" aria-label="L'Instant Basque — accueil">
+    <img src="https://www.linstantbasque.com/img/logo.png" alt="Logo L'Instant Basque"
+         onerror="this.style.display='none'">
+    <div class="nav-brand">L'Instant Basque <small>Restaurant basque · Brive-la-Gaillarde</small></div>
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="#restaurant">Infos</a></li>
+    <li><a href="#menu">La Carte</a></li>
+    <li><a href="#cave">Cave à Vins</a></li>
+    <li><a href="#chefs">Les Chefs</a></li>
+    <li><a href="#reservation" class="btn-nav">📅 Réserver</a></li>
+  </ul>
+  <div class="nav-icons" aria-label="Réseaux sociaux">
+    <a href="https://www.facebook.com/Linstant-Basque-155129811227772/" target="_blank" rel="noopener" aria-label="Facebook">
+      <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+    </a>
+    <a href="https://www.instagram.com/l_instant_basque_" target="_blank" rel="noopener" aria-label="Instagram">
+      <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke-width="2.5"/></svg>
+    </a>
+    <a href="https://wa.me/message/R5YH32BEUI5ZN1" target="_blank" rel="noopener" aria-label="WhatsApp" class="wa-icon">
+      <svg viewBox="0 0 24 24" style="fill:none;stroke:#25D366;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+    </a>
+  </div>
+</nav>
+
+<!-- WHATSAPP FLOTTANT -->
+<a href="https://wa.me/message/R5YH32BEUI5ZN1" class="float-wa" target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.2.6 4.3 1.7 6.1L4 28l7.2-1.7C12.9 27.4 14.4 28 16 28c6.6 0 12-5.4 12-12S22.6 3 16 3zm5.9 16.6c-.3.8-1.4 1.5-2.1 1.6-.6.1-1.4.1-2.2-.1-.5-.1-1.2-.4-2-.7-3.5-1.5-5.8-5-6-5.3-.2-.3-1.5-2-.1-3.7.3-.4.7-.5 1-.5h.7c.2 0 .5.1.7.5l.9 2.1c.1.2.1.5 0 .7l-.4.5-.5.5c-.1.1-.2.3-.1.5.5.8 1.1 1.6 1.8 2.2.8.7 1.6 1.1 2.2 1.4.2.1.4 0 .5-.1l.6-.7c.2-.2.4-.3.6-.2l2 .9c.2.1.3.2.4.4.2.5 0 1.3-.3 2z"/></svg>
+  <span>WhatsApp</span>
+</a>
+
+<!-- STICKY MOBILE -->
+<a href="https://sites.google.com/view/linstantbasque/accueil" class="sticky-resa" target="_blank" rel="noopener">📅 Réserver une table</a>
+
+<!-- ══════════ HERO ══════════ -->
+<div id="haut" class="hero" aria-label="L'Instant Basque — Restaurant basque à Brive-la-Gaillarde">
+  <div class="hero-gauche">
+    <p class="hero-eye">Brive-la-Gaillarde · Corrèze · Depuis 2011</p>
+    <h1>L'<em>Instant</em><br>Basque</h1>
+    <p class="hero-sub">Cuisine basque française &amp; espagnole</p>
+    <p class="hero-quote">« Ici, rien n'est fait à la maison —<br>tout est fait en cuisine »</p>
+    <div class="hero-btns">
+      <a href="https://sites.google.com/view/linstantbasque/accueil" class="btn-blanc" target="_blank" rel="noopener">📅 Réserver une table</a>
+      <a href="tel:+33555231556" class="btn-outline-w">📞 05 55 23 15 56</a>
+      <a href="#menu" class="btn-outline-w">La carte ↓</a>
+    </div>
+  </div>
+  <div class="hero-droite" style="position:relative">
+    <div class="hp1" role="img" aria-label="Plats de l'Instant Basque"></div>
+    <div class="hp2" role="img" aria-label="Salle du restaurant"></div>
+    <div class="hero-horaires">🕐 Mar – Sam · 12h–14h &amp; 19h–22h</div>
+  </div>
+</div>
+
+<!-- TRUST -->
+<div class="trust">
+  <div class="t-item"><span class="t-n">30+</span><span class="t-l">Ans d'expérience</span></div>
+  <div class="t-item"><span class="t-n">6 ★</span><span class="t-l">Maisons étoilées Michelin</span></div>
+  <div class="t-item"><span class="t-n">100%</span><span class="t-l">Produits frais quotidiens</span></div>
+  <div class="t-item"><span class="t-n">2011</span><span class="t-l">Ouverture à Brive</span></div>
+</div>
+
+<!-- ══════════ INFOS ══════════ -->
+<section class="sec-infos" id="restaurant" aria-labelledby="h-infos">
+  <div class="w">
+    <span class="eye">Informations pratiques</span>
+    <h2 class="titre" id="h-infos">Venez nous <em>rendre visite</em></h2>
+    <div class="infos-g reveal">
+      <div class="ic"><div class="ic-ico">🕐</div><p class="ic-l">Horaires</p><p class="ic-v">Mar – Sam<br>12h00 – 14h00<br>19h00 – 22h00</p></div>
+      <div class="ic"><div class="ic-ico">📞</div><p class="ic-l">Téléphone</p><p class="ic-v"><a href="tel:+33555231556">05 55 23 15 56</a></p></div>
+      <div class="ic"><div class="ic-ico">📍</div><p class="ic-l">Adresse</p><p class="ic-v"><a href="https://maps.google.com/?q=21+Promenade+des+Tilleuls+Brive" target="_blank" rel="noopener">21 Promenade des Tilleuls<br>19100 Brive-la-Gaillarde</a></p></div>
+      <div class="ic"><div class="ic-ico">✉️</div><p class="ic-l">Email</p><p class="ic-v"><a href="mailto:instantbasque.brive@gmail.com">instantbasque.brive@gmail.com</a></p></div>
+      <div class="ic"><div class="ic-ico">💳</div><p class="ic-l">Paiement</p><p class="ic-v">CB, espèces, chèques</p></div>
+      <div class="ic"><div class="ic-ico">🌿</div><p class="ic-l">La salle</p><p class="ic-v">Rénovée en 2021<br>Climatisée, végétalisée</p></div>
+      <div class="ic"><div class="ic-ico">👁️</div><p class="ic-l">Cuisine ouverte</p><p class="ic-v">Visible depuis la salle<br>Ici on ne triche pas !</p></div>
+      <div class="ic"><div class="ic-ico">🍷</div><p class="ic-l">Cave à vins</p><p class="ic-v">Vaste sélection<br>Conseil de François</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ PHILOSOPHIE ══════════ -->
+<section class="sec-philo" id="philosophie" aria-labelledby="h-philo">
+  <div class="w">
+    <div class="philo-g">
+      <div class="photos-g reveal">
+        <div class="pg1"><img src="https://www.linstantbasque.com/img/photos/ret-0019-calque-26-6140b4af71609.jpg" alt="Plat signature de l'Instant Basque" loading="lazy"></div>
+        <div class="pg2"><img src="https://www.linstantbasque.com/img/photos/ret-0011-calque-34-6140b3fb20c82.jpg" alt="Cuisine basque à Brive" loading="lazy"></div>
+        <div class="pg3"><img src="https://www.linstantbasque.com/img/photos/ret-0034-calque-9-6140b27f45576.jpg" alt="Spécialités de l'Instant Basque" loading="lazy"></div>
+      </div>
+      <div class="reveal">
+        <span class="eye">Notre philosophie</span>
+        <h2 class="titre" id="h-philo">Une cuisine qui <em>ne triche pas</em></h2>
+        <blockquote class="philo-q">« Ici, RIEN n'est fait à la MAISON, TOUT est fait en CUISINE »</blockquote>
+        <p class="philo-p">À L'Instant Basque, nous cuisinons des produits de qualité et vous servons des spécialités basques françaises et espagnoles. Le hasard n'a de place ni dans vos assiettes, ni dans la sélection de nos fournisseurs.</p>
+        <p class="philo-p">Tous nos plats sont réalisés avec des marchandises fraîches, livrées quotidiennement. La cuisine est ouverte sur la salle — car ici, on ne triche pas.</p>
+        <div class="philo-tags">
+          <span class="ptag">Produits frais quotidiens</span>
+          <span class="ptag">Fermiers &amp; labellisés</span>
+          <span class="ptag">Cuisine ouverte</span>
+          <span class="ptag">Fait en cuisine</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ MENU ══════════ -->
+<section class="sec-menu" id="menu" aria-labelledby="h-menu">
+  <div class="w">
+    <span class="eye">La Carte</span>
+    <h2 class="titre" id="h-menu">Des saveurs <em>authentiques</em></h2>
+    <p style="color:var(--gris-t);margin-bottom:2rem;font-style:italic;font-size:0.94rem;">Tous nos produits sont frais, fermiers et labellisés — livrés quotidiennement</p>
+
+    <div class="mtabs" role="tablist">
+      <button class="mt on" onclick="switchMenu(this,'pj')" role="tab">Menu du Jour</button>
+      <button class="mt" onclick="switchMenu(this,'ps')" role="tab">Plats Signature</button>
+      <button class="mt" onclick="switchMenu(this,'pc')" role="tab">Charcuteries</button>
+      <button class="mt" onclick="switchMenu(this,'pv')" role="tab">Viandes</button>
+      <button class="mt" onclick="switchMenu(this,'pm')" role="tab">Menu L'IB</button>
+    </div>
+
+    <div class="mpanel on" id="pj">
+      <div class="mi"><div><p class="mi-n">Plat du jour <span class="bv">frais</span></p><p class="mi-d">Produits fermiers &amp; labellisés, renouvelé chaque matin selon les arrivages</p></div><p class="mi-p">12,50 €</p></div>
+      <div class="mi"><div><p class="mi-n">Plat + Dessert du jour</p><p class="mi-d">La formule idéale pour un déjeuner gourmand</p></div><p class="mi-p">17,50 €</p></div>
+    </div>
+
+    <div class="mpanel" id="ps">
+      <p class="mcat">Poissons</p>
+      <div class="mi"><div><p class="mi-n">Pavé de merlu à l'espagnol</p><p class="mi-d">Pétales d'ail, cuit à l'unilatéral, purée maison, huile d'olive, Xérès</p></div><p class="mi-p">18,90 €</p></div>
+      <div class="mi"><div><p class="mi-n">Pavé de merlu à l'épicurienne</p><p class="mi-d">Tomate confite, citron au sel, oignons, olives noires, chorizo, purée maison</p></div><p class="mi-p">18,90 €</p></div>
+      <div class="mi"><div><p class="mi-n">Merlu cuit entier à l'espagnol <span class="bv">pour 2–3</span></p><p class="mi-d">Ail frit, huile d'olive, Xérès, pommes grenailles à l'anglaise</p></div><p class="mi-p">28,90 €/pers</p></div>
+      <div class="mi"><div><p class="mi-n">Merlu cuit entier à l'épicurienne <span class="bv">pour 2–3</span></p><p class="mi-d">Tomate confite, citron au sel, oignons, olives noires, chorizo, pommes grenailles</p></div><p class="mi-p">28,90 €/pers</p></div>
+      <p class="mcat">Basque &amp; Terroir</p>
+      <div class="mi"><div><p class="mi-n">Axoa des bords de la Nivelle</p><p class="mi-d">Bœuf &amp; veau limousins finement hachés, poivrons verts, jus tomaté, purée maison</p></div><p class="mi-p">17,90 €</p></div>
+      <p class="mcat">Épisodiques</p>
+      <div class="mi"><div><p class="mi-n">Pièce du boucher <span class="bv">pour 2</span></p><p class="mi-d">Cuite à la plancha, pommes sautées à l'ail, salade verte, jus de viande</p></div><p class="mi-p">59,00 €</p></div>
+    </div>
+
+    <div class="mpanel" id="pc">
+      <p class="mcat">Jambons ibériques &amp; basques</p>
+      <div class="mi"><div><p class="mi-n">Jambon Cinco Jotas Bellota 5J</p><p class="mi-d">100g — Sanchez Romero · 48 mois de séchage · le summum ibérique</p></div><p class="mi-p">35,50 €</p></div>
+      <div class="mi"><div><p class="mi-n">Jambon de Bayonne IGP</p><p class="mi-d">Maison Abotia · 24 mois de séchage</p></div><p class="mi-p">12,50 €</p></div>
+      <div class="mi"><div><p class="mi-n">Jambon Serrano</p><p class="mi-d">100g — Liorente Réserva</p></div><p class="mi-p">9,50 €</p></div>
+      <p class="mcat">Charcuteries basques</p>
+      <div class="mi"><div><p class="mi-n">Txistorra d'Oiartzun</p><p class="mi-d">Saucisse basque fabriquée artisanalement à Oiartzun</p></div><p class="mi-p">9,50 €</p></div>
+      <div class="mi"><div><p class="mi-n">Morcon</p><p class="mi-d">Mélange de chorizo et lomo — emblème de la charcuterie basque espagnole</p></div><p class="mi-p">9,50 €</p></div>
+    </div>
+
+    <div class="mpanel" id="pv">
+      <p class="mcat">Viande limousine d'exception</p>
+      <div class="mi"><div><p class="mi-n">Tartare de bœuf limousin</p><p class="mi-d">Haché minute, agrémenté au piment d'Espelette</p></div><p class="mi-p">24,50 €</p></div>
+      <div class="mi"><div><p class="mi-n">Faux-filet de bœuf limousin</p><p class="mi-d">Pommes sautées persillées, sauce béarnaise maison</p></div><p class="mi-p">29,90 €</p></div>
+      <p style="font-size:0.82rem;color:var(--gris-t);font-style:italic;margin-top:1rem;">Toutes nos pièces de bœuf sont servies avec pommes sautées persillées et sauce façon béarnaise.</p>
+    </div>
+
+    <div class="mpanel" id="pm">
+      <div class="menu-box">
+        <div class="menu-box-top"><h3>Menu L'Instant Basque</h3><span class="menu-box-prix">39,50 €</span></div>
+        <span class="menu-box-ttc">Prix TTC · Service compris</span>
+        <div class="menu-box-col"><strong>Entrée — au choix</strong><ul>
+          <li>Pâté basque aux piments d'Espelette · porc Label Rouge limousin IGP · salade des Jardins de Lagarde vinaigrette moutardée</li>
+          <li>Piquillos farcis d'une brandade de poisson · coulis de poivrons doux</li>
+          <li>Foie gras de canard mi-cuit · gésier confit en strates · confiture de figues au vin rouge</li>
+        </ul></div>
+        <div class="menu-box-col"><strong>Plat — au choix</strong><ul>
+          <li>Axoa revisité — veau français &amp; bœuf limousin, mijoté vin blanc, poivrons, piment d'Espelette, purée</li>
+          <li>Pavé de merlu à l'espagnol, cuit à l'unilatéral, pétales d'ail, purée maison</li>
+          <li>Tartare de bœuf limousin haché minute, piment d'Espelette, pommes sautées</li>
+        </ul></div>
+        <div class="menu-box-col"><strong>Fromage ou dessert — au choix</strong><ul>
+          <li>Crème brûlée au chocolat</li>
+          <li>Gâteau basque à la crème · sauce anglaise · caramel laitier</li>
+          <li>Tome de brebis basque 100% · confiture de cerises noires</li>
+        </ul></div>
+      </div>
+    </div>
+
+    <div class="menu-ctas">
+      <a href="https://instantbasquebrive.github.io/menu/" class="btn-vert" target="_blank" rel="noopener">Carte complète ↗</a>
+      <a href="https://sites.google.com/view/linstantbasque/accueil" class="btn-rouge" target="_blank" rel="noopener">📅 Réserver une table</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CAVE À VINS ══════════ -->
+<section class="sec-cave" id="cave" aria-labelledby="h-cave">
+  <div class="w">
+    <div class="cave-g">
+      <div class="reveal">
+        <span class="cave-eye">Cave à Vins</span>
+        <h2 class="titre" style="color:#fff;margin-bottom:1rem" id="h-cave">Une cave <em style="color:#ffb3b5">généreuse</em>,<br>le conseil de François</h2>
+        <p class="cave-p">L'Instant Basque, c'est aussi une cave à vins soigneusement constituée au fil des années. Des vins du Pays Basque aux grandes appellations françaises, en passant par des pépites espagnoles — la sélection est aussi vaste qu'éclectique.</p>
+        <p class="cave-p">Laissez-vous guider : chaque repas est l'occasion d'une belle rencontre vineuse. François est là pour vous surprendre et vous conseiller avec passion.</p>
+        <div class="cave-francois">
+          <p class="cave-f-nom">François</p>
+          <p class="cave-f-role">Co-fondateur · Passionné de vins</p>
+          <p class="cave-f-txt">Enfant de Corrèze comme Lionel, François a fait du vin sa seconde passion. Il saura vous conseiller avec enthousiasme le flacon idéal pour sublimer votre repas — des tanins d'Irouléguy aux grandes bouteilles qu'il garde jalousement pour les grandes occasions.</p>
+        </div>
+        <div class="cave-tags">
+          <span class="ctag">Vins du Pays Basque</span>
+          <span class="ctag">Irouléguy AOC</span>
+          <span class="ctag">Grandes appellations</span>
+          <span class="ctag">Pépites espagnoles</span>
+          <span class="ctag">Accords mets-vins</span>
+          <span class="ctag">Conseil personnalisé</span>
+        </div>
+      </div>
+      <div class="cave-photos reveal">
+        <div class="cave-ph tall">
+          <img src="https://www.linstantbasque.com/img/photos/ret-0003-calque-41-6140b30f71bc2.jpg" alt="Bar et cave à vins de l'Instant Basque" loading="lazy">
+        </div>
+        <div class="cave-ph">
+          <img src="https://www.linstantbasque.com/img/photos/ret-0006-calque-45-6140b38927881.jpg" alt="Sélection de vins" loading="lazy">
+        </div>
+        <div class="cave-ph">
+          <img src="https://www.linstantbasque.com/img/photos/ret-0004-calque-40-6140b365b6763.jpg" alt="Bar de l'Instant Basque" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CHEFS ══════════ -->
+<section class="sec-chefs" id="chefs" aria-labelledby="h-chefs">
+  <div class="w">
+    <div class="chefs-g">
+      <div class="chef-img reveal">
+        <img src="https://www.linstantbasque.com/img/photos/ret-0000-calque-44-6140b3534d8a6.jpg" alt="L'équipe de L'Instant Basque — Lionel, François et Marie" loading="lazy">
+      </div>
+      <div class="reveal">
+        <span class="eye">Les Artisans</span>
+        <h2 class="titre" id="h-chefs">Deux enfants de <em>Corrèze</em>,<br>amoureux du Pays Basque</h2>
+        <h3 class="chef-nom">Lionel</h3>
+        <p class="chef-role">Chef cuisinier · Plus de 30 ans d'expérience</p>
+        <p class="chef-bio">Après avoir œuvré dans de prestigieuses maisons étoilées Michelin à travers la France, l'envie d'ouvrir son propre restaurant l'emporte sur les étoiles. Il retrouve au pays son ami François, originaire lui aussi de Corrèze, et ensemble ils partagent cette aventure depuis le premier jour.</p>
+        <div class="etoiles-g" aria-label="Maisons étoilées Michelin">
+          <div class="et-item"><p class="et-nom">Le Moulin de la Gorce</p><p class="et-s">★★ La Roche-l'Abeille</p></div>
+          <div class="et-item"><p class="et-nom">Hostellerie de Levernois</p><p class="et-s">★★★ Levernois</p></div>
+          <div class="et-item"><p class="et-nom">Maison Lameloise</p><p class="et-s">★★★ Chagny-en-Bourgogne</p></div>
+          <div class="et-item"><p class="et-nom">L'Europe</p><p class="et-s">★ Colmar</p></div>
+          <div class="et-item"><p class="et-nom">Campagne &amp; Gourmandises</p><p class="et-s">Biarritz</p></div>
+        </div>
+        <div class="team-note">Vite rejoints par <strong>Marie</strong>, ils ouvrent l'Instant Basque le <strong>3 juin 2011</strong>. En 2021, pour les 10 ans, la salle est entièrement rénovée : lumineuse, végétalisée, climatisée — et toujours cette cuisine ouverte visible depuis votre table.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ GALERIE ══════════ -->
+<section class="sec-gal" aria-labelledby="h-gal">
+  <div class="w gal-h">
+    <span class="eye">En Images</span>
+    <h2 class="titre" id="h-gal">La salle, le bar &amp; <em>les assiettes</em></h2>
+  </div>
+  <div class="gal-g">
+    <div class="gi"><img src="https://www.linstantbasque.com/img/photos/ret-0000-calque-44-6140b3534d8a6.jpg" alt="Ambiance de la salle rénovée 2021" loading="lazy"></div>
+    <div class="gi"><img src="https://www.linstantbasque.com/img/photos/ret-0019-calque-26-6140b4af71609.jpg" alt="Plat signature basque" loading="lazy"></div>
+    <div class="gi"><img src="https://www.linstantbasque.com/img/photos/ret-0009-calque-36-6140b3cf143cf.jpg" alt="Cuisine ouverte" loading="lazy"></div>
+    <div class="gi"><img src="https://www.linstantbasque.com/img/photos/ret-0033-calque-10-6140b268f41fb.jpg" alt="Charcuteries basques" loading="lazy"></div>
+    <div class="gi"><img src="https://www.linstantbasque.com/img/photos/ret-0039-calque-3-6140b501355cf.jpg" alt="Dans l'assiette — spécialités basques" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- ══════════ AVIS ══════════ -->
+<section class="sec-avis" aria-labelledby="h-avis">
+  <div class="w">
+    <span class="eye" style="color:#ffb3b5"><span style="display:block;width:18px;height:2px;background:#ffb3b5"></span>Témoignages</span>
+    <h2 class="titre" style="color:#fff;margin-bottom:0" id="h-avis">Ce que disent <em style="color:#ffb3b5">nos clients</em></h2>
+    <div class="avis-g reveal">
+      <div class="avis-c"><p class="avis-e">★★★★★</p><p class="avis-t">« Un délice ! De l'apéro au dessert. Un plaisir de voir le poisson servi devant nos yeux. Service très agréable, personnel très gentil. On reviendra ! »</p><p class="avis-a">— Stéphanie</p></div>
+      <div class="avis-c"><p class="avis-e">★★★★★</p><p class="avis-t">« Je suis fan du Pays Basque et de sa gastronomie — quel plaisir de trouver un aussi bon restaurant lors de notre voyage. Nous reviendrons l'année prochaine, c'est sûr. »</p><p class="avis-a">— Aurélie</p></div>
+      <div class="avis-c"><p class="avis-e">★★★★★</p><p class="avis-t">« Régalade de fou ! Trop bon, juste un regret de ne pas avoir tout goûté. Merci pour l'accueil, le service et la rencontre avec le chef. On reviendra très vite ! »</p><p class="avis-a">— Melanie</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ RÉSERVATION ══════════ -->
+<section class="sec-resa" id="reservation" aria-labelledby="h-resa">
+  <div class="w">
+    <span class="eye" style="color:#b7e4c7"><span style="display:block;width:18px;height:2px;background:#b7e4c7"></span>Réservation</span>
+    <h2 class="titre" style="color:#fff" id="h-resa">Réservez votre <em style="color:#b7e4c7">table</em></h2>
+    <p style="color:rgba(255,255,255,0.6);margin-bottom:0.4rem;">Par téléphone, en ligne, par email ou WhatsApp</p>
+    <a href="tel:+33555231556" class="resa-tel">05 55 23 15 56</a>
+    <p class="resa-adr">21 Promenade des Tilleuls · 19100 Brive-la-Gaillarde<br>Mardi – Samedi : 12h–14h &amp; 19h–22h</p>
+    <div class="resa-btns">
+      <a href="https://sites.google.com/view/linstantbasque/accueil" class="btn-blanc-plein" target="_blank" rel="noopener">📅 Réserver en ligne</a>
+      <a href="https://wa.me/message/R5YH32BEUI5ZN1" class="btn-ow" target="_blank" rel="noopener">💬 WhatsApp</a>
+      <a href="mailto:instantbasque.brive@gmail.com" class="btn-ow">✉️ Email</a>
+    </div>
+    <p class="lang-t">Réservation disponible en 6 langues</p>
+    <div class="lang-g">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSc1VA3gAOQ1yl9f_jf0PsMfkGwPq5Qe2q3DzomwyzQ9iHcg0A/viewform" class="lang-a" target="_blank" rel="noopener">🇫🇷 Français</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfCetR2GXmePn9mHJqlZq2FQTDxJ68xQR5MBU95J40P7qv7rg/viewform" class="lang-a" target="_blank" rel="noopener">🇬🇧 English</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfr1xglnHcYKqD6s5ZZx0al6dX3BhSgTMKXKIyn8LH9LTsyIQ/viewform" class="lang-a" target="_blank" rel="noopener">🇪🇸 Español</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSedmblPzeyFG7xjep71cuWOADDrVkDqZlxFIqTr1njyOR_yfA/viewform" class="lang-a" target="_blank" rel="noopener">🇮🇹 Italiano</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdWpE6GodOzE7OgIlvcfvkbmSH7qYjXTMcNBysVHbJZG-g9PQ/viewform" class="lang-a" target="_blank" rel="noopener">🇩🇪 Deutsch</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdHCX0tlQoCqvcjI0DPOjPtryVSUfnrlY44Kl6jAid_aNVqag/viewform" class="lang-a" target="_blank" rel="noopener">🇵🇹 Português</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer role="contentinfo">
+  <div class="footer-g">
+    <div>
+      <p class="f-logo">L'Instant Basque</p>
+      <p class="f-desc">Restaurant de cuisine basque française et espagnole à Brive-la-Gaillarde. Chef étoilé Michelin, cave à vins généreuse conseillée par François, produits frais depuis 2011.</p>
+      <div class="f-soc" aria-label="Réseaux sociaux">
+        <a href="https://www.facebook.com/Linstant-Basque-155129811227772/" class="f-s" target="_blank" rel="noopener" aria-label="Facebook">fb</a>
+        <a href="https://www.instagram.com/l_instant_basque_" class="f-s" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+        <a href="https://wa.me/message/R5YH32BEUI5ZN1" class="f-s wa" target="_blank" rel="noopener" aria-label="WhatsApp">wa</a>
+      </div>
+    </div>
+    <div>
+      <p class="f-col-t">Navigation</p>
+      <ul class="f-links">
+        <li><a href="#restaurant">Le Restaurant</a></li>
+        <li><a href="#menu">La Carte</a></li>
+        <li><a href="https://instantbasquebrive.github.io/menu/" target="_blank" rel="noopener">Carte complète</a></li>
+        <li><a href="#cave">Cave à Vins</a></li>
+        <li><a href="#chefs">Les Chefs</a></li>
+        <li><a href="#reservation">Réservation</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="f-col-t">Horaires</p>
+      <ul class="f-links">
+        <li style="color:rgba(255,255,255,0.5);font-size:.86rem;">Mardi – Samedi</li>
+        <li style="color:rgba(255,255,255,0.5);font-size:.86rem;">12h00 – 14h00</li>
+        <li style="color:rgba(255,255,255,0.5);font-size:.86rem;">19h00 – 22h00</li>
+        <li style="margin-top:.7rem"><a href="https://sites.google.com/view/linstantbasque/accueil" target="_blank" rel="noopener" style="color:var(--rouge-vif)!important;font-weight:700">→ Réserver en ligne</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="f-col-t">Contact</p>
+      <div class="f-cline">📍 <span>21 Promenade des Tilleuls<br>19100 Brive-la-Gaillarde</span></div>
+      <div class="f-cline">📞 <a href="tel:+33555231556">05 55 23 15 56</a></div>
+      <div class="f-cline">✉️ <a href="mailto:instantbasque.brive@gmail.com">instantbasque.brive@gmail.com</a></div>
+      <div class="f-cline">💬 <a href="https://wa.me/message/R5YH32BEUI5ZN1" target="_blank" rel="noopener">WhatsApp</a></div>
+    </div>
+  </div>
+  <div class="footer-bot">
+    <p class="footer-leg">© 2024 L'Instant Basque · <a href="https://www.linstantbasque.com/mentions-legales">Mentions légales</a> · <a href="https://www.linstantbasque.com/plan-du-site">Plan du site</a></p>
+    <p class="footer-leg">Restaurant basque · Brive-la-Gaillarde · Corrèze</p>
+  </div>
+</footer>
+
+<script>
+function switchMenu(btn,id){
+  document.querySelectorAll('.mt').forEach(t=>t.classList.remove('on'));
+  document.querySelectorAll('.mpanel').forEach(p=>p.classList.remove('on'));
+  btn.classList.add('on');
+  document.getElementById(id).classList.add('on');
+}
+const io=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('ok');io.unobserve(x.target)}})},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'})}
+  });
+});
+window.addEventListener('scroll',()=>{
+  const n=document.querySelector('nav');
+  n.style.height=window.scrollY>60?'52px':'62px';
+},{passive:true});
+</script>
+</body>
+</html>
